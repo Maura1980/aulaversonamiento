@@ -9,7 +9,7 @@ const rl = readline.createInterface({
     output: process.stdout
 });
 
-let numeroAleatorio = Math.floor(Math.random() * 10) + 1;
+let numeroAleatorio = Math.floor(Math.random() * 200) + 1;
 let numeroUsuario = 0;
 let tentativa = 1;
 
@@ -17,7 +17,7 @@ adivinhacao();
 
 function adivinhacao() {
 
-    rl.question("Digite um número de 1 a 100: ", input => {
+    rl.question("Digite um número de 1 a 200: ", input => {
         numeroUsuario = parseInt(input);
 
         if (numeroUsuario === numeroAleatorio) {
